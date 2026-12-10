@@ -2,7 +2,7 @@
 
 **Evaluating event order and irregular timing in transformer models for longitudinal patient risk prediction.**
 
-A local PyTorch research prototype for a first discussion with Moshir Harsh. It implements the supplied project brief as a reproducible synthetic experiment and an interactive application. All events and outcomes are invented. This repository does not reproduce the attached papers, estimate real cancer risk, or establish clinical validity. Novelty remains a research question.
+A local PyTorch research prototype. It implements the supplied project brief as a reproducible synthetic experiment and an interactive application. All events and outcomes are invented. This repository does not reproduce the attached papers, estimate real cancer risk, or establish clinical validity. Novelty remains a research question.
 
 ## Collaborative development
 
