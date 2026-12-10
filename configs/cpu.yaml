@@ -1,0 +1,19 @@
+data_seed: 2026
+split_seed: 11
+n_patients: 5000
+seeds: [17, 29, 43]
+scenarios: [frequency, order, gap, shuffled]
+noise: 0.10
+positive_probability: 0.80
+device: cpu
+threads: 4
+epochs: 8
+batch_size: 128
+learning_rate: 0.001
+weight_decay: 0.01
+hidden_dim: 64
+layers: 2
+heads: 4
+dropout: 0.1
+bootstrap_samples: 300
+output: results
