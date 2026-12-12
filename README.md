@@ -43,11 +43,10 @@ benchmark views work. Existing reports are retained as documentation and should
 be reviewed before publication. `source_manifest.json` remains the historical
 delivery snapshot, not a manifest of subsequent collaboration changes.
 
-## Present the project in 15-30 minutes
+## Understand the project in 15-30 minutes
 
 Open [the research walkthrough](reports/Moshir_research_walkthrough.pptx). Slides 1-19 form a roughly 22-minute presentation; slides 20-27 are an appendix for questions. Each slide includes speaker notes, and the tables and charts are editable. The earlier six-slide presentation remains available separately.
 
-Read [the plain-language call guide](reports/plain_language_call_guide.pdf) before presenting. It covers the input data, actual outputs, paper connections, graph meanings, likely questions, and a two-minute VS Code demonstration. [Speaker notes in text form](reports/presentation_speaker_notes.md) are also available.
 
 ## Open the showcase on this laptop
 
